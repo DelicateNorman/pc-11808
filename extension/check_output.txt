@@ -1,0 +1,32 @@
+gaps.cpp; prefix counts, lengths 1 to 7
+q=15: 1 8 600 26224 297364 16463 0
+q=16: 1 8 640 31112 457880 73404 0
+q=17: 1 18 1683 102330 2238140 1074440 0
+q=18: 1 19 1872 123228 3200361 2887785 97
+q=19: 1 30 3420 275180 9907727 19471600 7894
+
+independent.cpp; different block order
+q=15: 1 8 600 36000 304044 18494 0
+q=16: 1 8 640 40960 465850 77146 0
+q=17: 1 18 1683 130050 2263510 1136238 0
+q=18: 1 19 1872 152280 3233015 2986785 97
+q=19: 1 30 3420 332120 9973152 20120888 7894
+
+compare.py
+distinct tuples 7991
+sorted SHA256 d127793669beec4d12c4cc6acd00e855d9678155fb00f7aeb9a9ad5c310d758c
+
+collisions.py
+sum certificates and doubled-proof rejections 7991
+by order and largest bucket [((18, 2), 28), ((18, 3), 69), ((19, 2), 1862), ((19, 3), 5813), ((19, 4), 219)]
+number of nonzero multipliers [(2, 931), (3, 3160), (4, 956), (5, 1131), (6, 1104), (7, 707), (8, 2)]
+
+modular.py
+directed-gap obstructions modulo 1024 [(18, 97), (19, 7894)]
+
+control.py
+q=20: both enumerators agree on 1 capacity completions
+witness passes 182 ordered gaps and both phase checks
+
+qubit.py
+equatorial nonperiodic boundary, wrong weights, subcap and no-reference cases OK
